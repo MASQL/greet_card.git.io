@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Sayangku ❤️</title>
+    <style>
+        /* Base Setup */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #fbc5d8 0%, #fec5bb 50%, #fae1dd 100%);
+            min-height: 100vh;
+            color: #4a4a4a;
+            padding: 25px 12px;
+            display: block;
+        }
+
+        /* Container Card */
+        .wrapper {
+            max-width: 550px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(251, 133, 166, 0.25);
+            padding: 35px 20px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.6);
+        }
+
+        .decor-hearts {
+            font-size: 26px;
+            margin-bottom: 10px;
+            animation: bounce 2s infinite ease-in-out;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        /* Header Layout */
+        .header h1 {
+            font-size: 26px;
+            color: #c9184a;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+            margin-bottom: 8px;
+        }
+
+        .header p {
+            font-size: 13px;
+            color: #ff4d6d;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 25px;
+        }
+
+        /* LDR Route Box */
+        .ldr-route {
+            background: rgba(255, 240, 243, 0.95);
+            border: 2px dashed #ffb3c1;
+            border-radius: 16px;
+            padding: 20px 15px;
+            margin-bottom: 25px;
+        }
+
+        .route-table {
+            display: table;
+            width: 100%;
+            margin: 10px 0;
+        }
+
+        .route-cell {
+            display: table-cell;
+            vertical-align: middle;
+            width: 40%;
+        }
+
+        .route-cell.center-line {
+            width: 20%;
+            position: relative;
+        }
+
+        .city-name {
+            font-size: 16px;
+            font-weight: 700;
+            color: #800f2f;
+        }
+
+        .city-label {
+            font-size: 11px;
+            color: #a71e34;
+            margin-top: 4px;
+        }
+
+        .line-dot {
+            height: 2px;
+            background: #ff4d6d;
+            width: 100%;
+            display: inline-block;
+            position: relative;
+        }
+
+        .heart-badge {
+            font-size: 16px;
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .ldr-quote {
+            font-size: 12.5px;
+            font-style: italic;
+            color: #590d22;
+            margin-top: 12px;
+            line-height: 1.4;
+        }
+
+        /* Audio Player */
+        .audio-wrapper {
+            background: #fff;
+            border-radius: 50px;
+            padding: 15px 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(255, 77, 109, 0.1);
+            border: 1px solid #ffe5ec;
+        }
+
+        .audio-title {
+            font-size: 13px;
+            color: #ff4d6d;
+            font-weight: 600;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        audio {
+            width: 100%;
+            height: 32px;
+            outline: none;
+        }
+
+        /* Responsive Photo Gallery Grid */
+        .gallery-section {
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        .gallery-title {
+            font-size: 15px;
+            color: #c9184a;
+            font-weight: 700;
+            margin-bottom: 12px;
+            text-align: center;
+            display: block;
+        }
+
+        .gallery-grid {
+            display: block;
+            width: 100%;
+        }
+
+        .gallery-row {
+            display: table;
+            width: 100%;
+            table-layout: fixed;
+            margin-bottom: 10px;
+        }
+
+        .gallery-item {
+            display: table-cell;
+            padding: 5px;
+            width: 50%;
+            vertical-align: top;
+        }
+
+        .photo-card {
+            background: #ffffff;
+            padding: 8px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            border: 1px solid #ffe5ec;
+            text-align: center;
+        }
+
+        .photo-placeholder {
+            width: 100%;
+            height: 160px;
+            background: #ffe5ec;
+            border-radius: 8px;
+            display: block;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .photo-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .photo-caption {
+            font-size: 11.5px;
+            color: #777;
+            margin-top: 8px;
+            font-style: italic;
+            line-height: 1.3;
+        }
+
+        /* Romantic Letter Box */
+        .romantic-letter {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 25px 20px;
+            text-align: left;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+            border-left: 5px solid #ff4d6d;
+            margin-bottom: 25px;
+            line-height: 1.7;
+            font-size: 14.5px;
+        }
+
+        .romantic-letter p {
+            margin-bottom: 15px;
+            color: #4a4a4a;
+        }
+
+        .romantic-letter p:last-child {
+            margin-bottom: 0;
+        }
+
+        .signature {
+            text-align: right;
+            font-weight: 600;
+            color: #c9184a;
+            margin-top: 20px !important;
+        }
+
+        /* Live Counter Layout */
+        .counter-box {
+            background: rgba(255, 255, 255, 0.7);
+            border-radius: 16px;
+            padding: 20px 10px;
+            margin-bottom: 10px;
+        }
+
+        .counter-title {
+            font-size: 13px;
+            color: #777;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .grid-table {
+            display: table;
+            width: 100%;
+        }
+
+        .grid-col {
+            display: table-cell;
+            width: 25%;
+            text-align: center;
+        }
+
+        .num-display {
+            font-size: 22px;
+            font-weight: 700;
+            color: #ff4d6d;
+            background: #fff;
+            width: 50px;
+            height: 50px;
+            display: inline-block;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+            margin-bottom: 6px;
+            padding-top: 8px;
+        }
+
+        .label-display {
+            font-size: 10px;
+            color: #888;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        /* Footer */
+        .footer-note {
+            margin-top: 30px;
+            font-size: 11px;
+            color: #a71e34;
+            border-top: 1px solid rgba(255, 179, 193, 0.3);
+            padding-top: 15px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <div class="decor-hearts">✨ ❤️ 🎂 ❤️ ✨</div>
+        
+        <!-- Header Utama -->
+        <div class="header">
+            <h1>Selamat Ulang Tahun, Sayang!</h1>
+            <p>18 MEI 2026 • SPESIAL UNTUK PACARKU</p>
+        </div>
+
+        <!-- LDR Jarak Section -->
+        <div class="ldr-route">
+            <div class="route-table">
+                <div class="route-cell">
+                    <div class="city-name">Bengkulu</div>
+                    <div class="city-label">Lokasi Aku 🏠</div>
+                </div>
+                <div class="route-cell center-line">
+                    <span class="line-dot"></span>
+                    <span class="heart-badge">✈️</span>
+                </div>
+                <div class="route-cell">
+                    <div class="city-name">Surabaya</div>
+                    <div class="city-label">Tempat Kamu 👑</div>
+                </div>
+            </div>
+            <p class="ldr-quote">"Meskipun koordinat kita berbeda ribuan kilometer, detak jantung kita selalu berada di frekuensi rindu yang sama."</p>
+        </div>
+
+        <!-- Musik Player Background -->
+        <div class="audio-wrapper">
+            <span class="audio-title">🎵 Putar Musik Pengiring Rindu</span>
+            <audio controls autoplay loop>
+                <!-- Ganti URL di bawah ini dengan link file MP3 lagu pilihan kalian -->
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                Browser kamu tidak mendukung element audio.
+            </audio>
+        </div>
+
+        <!-- Galeri Foto Polaroid Minimalis -->
+        <div class="gallery-section">
+            <span class="gallery-title">📸 Galeri Kenangan & Rindu</span>
+            <div class="gallery-grid">
+                <!-- Baris 1 -->
+                <div class="gallery-row">
+                    <div class="gallery-item">
+                        <div class="photo-card">
+                            <div class="photo-placeholder">
+                                <!-- Ganti src dengan link/path foto pacarmu -->
+                                <img src="https://picsum.photos/400/400?random=1" alt="Foto Kenangan 1">
+                            </div>
+                            <div class="photo-caption">Senyuman favoritku yang selalu kurindukan...</div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="photo-card">
+                            <div class="photo-placeholder">
+                                <img src="https://picsum.photos/400/400?random=2" alt="Foto Kenangan 2">
+                            </div>
+                            <div class="photo-caption">Tempat terbaik adalah saat di sampingmu.</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Baris 2 -->
+                <div class="gallery-row">
+                    <div class="gallery-item">
+                        <div class="photo-card">
+                            <div class="photo-placeholder">
+                                <img src="https://picsum.photos/400/400?random=3" alt="Foto Kenangan 3">
+                            </div>
+                            <div class="photo-caption">Bengkulu-Surabaya nggak akan melemahkan kita.</div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="photo-card">
+                            <div class="photo-placeholder">
+                                <img src="https://picsum.photos/400/400?random=4" alt="Foto Kenangan 4">
+                            </div>
+                            <div class="photo-caption">Selamat bertambah usia, kesayanganku! ❤️</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Surat Ucapan Romantis -->
+        <div class="romantic-letter">
+            <p><strong>Hai Sayangku, Happy Birthday! 🎉</strong></p>
+            <p>Hari ini, tepat di tanggal 18 Mei 2026, lembaran usiamu resmi bertambah. Dan di detik ini pula rasa kagum serta sayangku ke kamu tumbuh jauh lebih besar dari hari kemarin.</p>
+            <p>Aku tahu Bengkulu ke Surabaya itu bukan jarak yang dekat. Melewati hari spesial tanpa ada aku di sampingmu untuk memeluk atau sekadar menemani tiup lilin pasti rasanya ada yang kurang. Maafkan aku ya, sayang, kali ini jarak masih menjadi pelindung rindu kita.</p>
+            <p>Tapi ketahuilah, tidak ada satu kilometer pun dari bentangan jarak ini yang mampu mengurangi kehadiranku di dalam doa-doamu. Semoga kamu selalu diberikan kesehatan, dilimpahkan kebahagiaan, dimudahkan semua urusan langkahmu di sana, dan tetap menjadi sosok penyayang yang selalu kubanggakan.</p>
+            <p>Tetap bertahan dan berjuang bersama aku ya? Jarak ini hanya angka penunjuk peta, tapi hati kita sudah menetap di satu tujuan yang sama.</p>
+            <p class="signature">Peluk jauh dari Bengkulu,<br>Sayangmu ❤️</p>
+        </div>
+
+        <!-- Real-time Tracker Waktu Hari Spesial -->
+        <div class="counter-box">
+            <p class="counter-title">Waktu Berjalan di Hari Ulang Tahunmu ✨</p>
+            <div class="grid-table">
+                <div class="grid-col">
+                    <div class="num-display" id="day-box">00</div>
+                    <div class="label-display">Hari</div>
+                </div>
+                <div class="grid-col">
+                    <div class="num-display" id="hour-box">00</div>
+                    <div class="label-display">Jam</div>
+                </div>
+                <div class="grid-col">
+                    <div class="num-display" id="min-box">00</div>
+                    <div class="label-display">Menit</div>
+                </div>
+                <div class="grid-col">
+                    <div class="num-display" id="sec-box">00</div>
+                    <div class="label-display">Detik</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Semat -->
+        <div class="footer-note">
+            <p>Dibuat dengan sepenuh hati • Ditujukan hanya untukmu</p>
+        </div>
+    </div>
+
+    <!-- JavaScript Penghitung Waktu Logika -->
+    <script>
+        const targetBirthday = new Date("May 18, 2026 00:00:00").getTime();
+
+        function hitungWaktu() {
+            const waktuSekarang = new Date().getTime();
+            let selisih = targetBirthday - waktuSekarang;
+
+            if (selisih < 0) {
+                selisih = waktuSekarang - targetBirthday;
+            }
+
+            const hitungHari = Math.floor(selisih / (1000 * 60 * 60 * 24));
+            const hitungJam = Math.floor((selisih % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const hitungMenit = Math.floor((selisih % (1000 * 60 * 60)) / (1000 * 60));
+            const hitungDetik = Math.floor((selisih % (1000 * 60)) / 1000);
+
+            document.getElementById("day-box").innerText = hitungHari.toString().padStart(2, '0');
+            document.getElementById("hour-box").innerText = hitungJam.toString().padStart(2, '0');
+            document.getElementById("min-box").innerText = hitungMenit.toString().padStart(2, '0');
+            document.getElementById("sec-box").innerText = hitungDetik.toString().padStart(2, '0');
+        }
+
+        setInterval(hitungWaktu, 1000);
+        hitungWaktu();
+    </script>
+</body>
+</html>
