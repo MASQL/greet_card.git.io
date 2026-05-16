@@ -148,7 +148,7 @@
             outline: none;
         }
 
-        /* Responsive Photo Gallery Grid */
+        /* Gallery Grid (Utuh 4 Foto) */
         .gallery-section {
             margin-bottom: 25px;
             text-align: left;
@@ -214,6 +214,33 @@
             margin-top: 8px;
             font-style: italic;
             line-height: 1.3;
+        }
+
+        /* Section Khusus Video Terpisah */
+        .video-section {
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .video-card {
+            background: #ffffff;
+            padding: 12px;
+            border-radius: 16px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border: 1px solid #ffe5ec;
+        }
+
+        .video-container {
+            width: 100%;
+            border-radius: 10px;
+            overflow: hidden;
+            background: #000;
+            display: block;
+        }
+
+        video {
+            width: 100%;
+            display: block;
         }
 
         /* Romantic Letter Box */
@@ -334,27 +361,26 @@
             <p class="ldr-quote">"Meskipun koordinat kita berbeda ribuan kilometer, detak jantung kita selalu berada di frekuensi rindu yang sama."</p>
         </div>
 
-        <!-- Musik Player Background -->
+        <!-- Musik / Audio Player Rekaman Suara (.m4a) -->
         <div class="audio-wrapper">
-            <span class="audio-title">🎵 Putar Musik Pengiring Rindu</span>
+            <span class="audio-title">🎵 Dengerin Suara Aku di Sini Ya Sayang</span>
             <audio controls autoplay loop>
-                <!-- Ganti URL di bawah ini dengan link file MP3 lagu pilihan kalian -->
-                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                <source src="music.mp3" type="audio/mp4">
                 Browser kamu tidak mendukung element audio.
             </audio>
         </div>
 
-        <!-- Galeri Foto Polaroid Minimalis -->
+        <!-- Galeri Kenangan (Utuh 4 Foto) -->
         <div class="gallery-section">
             <span class="gallery-title">📸 Galeri Kenangan & Rindu</span>
             <div class="gallery-grid">
-                <!-- Baris 1 -->
+                
+                <!-- Baris 1: Foto 1 & Foto 2 -->
                 <div class="gallery-row">
                     <div class="gallery-item">
                         <div class="photo-card">
                             <div class="photo-placeholder">
-                                <!-- Ganti src dengan link/path foto pacarmu -->
-                                <img src="https://picsum.photos/400/400?random=1" alt="Foto Kenangan 1">
+                                <img src="5.jpeg" alt="Foto 1">
                             </div>
                             <div class="photo-caption">Senyuman favoritku yang selalu kurindukan...</div>
                         </div>
@@ -362,42 +388,59 @@
                     <div class="gallery-item">
                         <div class="photo-card">
                             <div class="photo-placeholder">
-                                <img src="https://picsum.photos/400/400?random=2" alt="Foto Kenangan 2">
+                                <img src="2.jpeg" alt="Foto 2">
                             </div>
-                            <div class="photo-caption">Tempat terbaik adalah saat di sampingmu.</div>
+                            <div class="photo-caption">Gigitan Meongg .</div>
                         </div>
                     </div>
                 </div>
-                <!-- Baris 2 -->
+
+                <!-- Baris 2: Foto 3 & Foto 4 -->
                 <div class="gallery-row">
                     <div class="gallery-item">
                         <div class="photo-card">
                             <div class="photo-placeholder">
-                                <img src="https://picsum.photos/400/400?random=3" alt="Foto Kenangan 3">
+                                <img src="3.jpeg" alt="Foto 3">
                             </div>
-                            <div class="photo-caption">Bengkulu-Surabaya nggak akan melemahkan kita.</div>
+                            <div class="photo-caption">Mie Ayam Paling Kusuka.</div>
                         </div>
                     </div>
                     <div class="gallery-item">
                         <div class="photo-card">
                             <div class="photo-placeholder">
-                                <img src="https://picsum.photos/400/400?random=4" alt="Foto Kenangan 4">
+                                <img src="4.jpeg" alt="Foto 4">
                             </div>
                             <div class="photo-caption">Selamat bertambah usia, kesayanganku! ❤️</div>
                         </div>
                     </div>
                 </div>
+
             </div>
         </div>
 
-        <!-- Surat Ucapan Romantis -->
+        <!-- Surat Ucapan Sesuai Bahasa Santai Kamu -->
         <div class="romantic-letter">
-            <p><strong>Hai Sayangku, Happy Birthday! 🎉</strong></p>
-            <p>Hari ini, tepat di tanggal 18 Mei 2026, lembaran usiamu resmi bertambah. Dan di detik ini pula rasa kagum serta sayangku ke kamu tumbuh jauh lebih besar dari hari kemarin.</p>
-            <p>Aku tahu Bengkulu ke Surabaya itu bukan jarak yang dekat. Melewati hari spesial tanpa ada aku di sampingmu untuk memeluk atau sekadar menemani tiup lilin pasti rasanya ada yang kurang. Maafkan aku ya, sayang, kali ini jarak masih menjadi pelindung rindu kita.</p>
-            <p>Tapi ketahuilah, tidak ada satu kilometer pun dari bentangan jarak ini yang mampu mengurangi kehadiranku di dalam doa-doamu. Semoga kamu selalu diberikan kesehatan, dilimpahkan kebahagiaan, dimudahkan semua urusan langkahmu di sana, dan tetap menjadi sosok penyayang yang selalu kubanggakan.</p>
-            <p>Tetap bertahan dan berjuang bersama aku ya? Jarak ini hanya angka penunjuk peta, tapi hati kita sudah menetap di satu tujuan yang sama.</p>
+            <p><strong>Halo sayang, HBD ya! Selamat ulang tahun... 🎉</strong></p>
+            <p>Semoga kamu panjang umur, tetap sehat, tambah pintar terus biar semuanya lebih lancar.</p>
+            <p>Semoga di tahun ini kamu jadi lebih baik lagi, bisa belajar dari tahun-tahun kemarin. Terus makin sayang sama orang tua, dan mikir belajarnya nanti buat investasi ke depan.</p>
+            <p>Maaf ya aku belum bisa datang... Nanti aku usahain deh, pas ada waktu luang aku bakal ke situ lagi ya, Sayang. ❤️</p>
+            <p><em>Jangan lupa klik tombol play di atas buat dengerin suara aku langsung ya!</em></p>
             <p class="signature">Peluk jauh dari Bengkulu,<br>Sayangmu ❤️</p>
+        </div>
+
+        <!-- Section Terpisah Khusus Video Kolase -->
+        <div class="video-section">
+            <span class="gallery-title">🎞️Aku Rindu Momen Itu</span>
+            <div class="video-card">
+                <div class="video-container">
+                    <!-- Ganti video.mp4 dengan nama file video kolasemu -->
+                    <video controls>
+                        <source src="vid.mp4" type="video/mp4">
+                        Browser tidak mendukung video.
+                    </video>
+                </div>
+                <div class="photo-caption" style="margin-top: 10px;">Kamu inget momen-momen nya nggak? ✨</div>
+            </div>
         </div>
 
         <!-- Real-time Tracker Waktu Hari Spesial -->
@@ -423,7 +466,7 @@
             </div>
         </div>
 
-        <!-- Footer Semat -->
+        <!-- Footer -->
         <div class="footer-note">
             <p>Dibuat dengan sepenuh hati • Ditujukan hanya untukmu</p>
         </div>
